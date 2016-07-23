@@ -7,7 +7,7 @@
 * apache
 * xampp or wamp server
 * mysql
-* shopping.sql to mysql 
+* import shopping.sql to mysql 
 * run project
 * login by username :admin and password :admin
 
